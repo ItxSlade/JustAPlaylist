@@ -2,8 +2,11 @@
 #EXTINF:0,Первый канал HD
 #EXTGRP:Rutube VPN
 https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=q40R6r-s6JxUfE3pWc_ejQ&e=2080556500&scheme=https
-#EXTINF:-1 tvg-id="Russia1.ru@SD",Россия 1 (Санкт-Петербург) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/spb/russia1-hd/index.m3u8
+#EXTINF:0,Россия 1 (Санкт-Петербург) (1080p)
+http://live-gtrk.smotrim.ru/vgtrk/maykop/russia1-hd/index.m3u8
+#EXTINF:0,Россия 24
+#EXTGRP:Информационные
+https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8
 #EXTINF:0,НТВ HD
 #EXTGRP:Rutube VPN
 https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?s=VEKgOM2ZFFga-UT0RgwuAQ&e=2080556501&scheme=https
@@ -13,15 +16,6 @@ https://bl.rutube.ru/livestream/546602986e6a424d74d594876ddb3f04/index.m3u8?s=79
 #EXTINF:0,Звезда
 #EXTGRP:Rutube VPN
 https://bl.rutube.ru/livestream/5ab908fccfac5bb43ef2b1e4182256b0/index.m3u8?s=FWM3pFUZ7jDnHYAuWYVruQ&e=2080556519&scheme=https
-#EXTINF:0,Россия 24
-#EXTGRP:Информационные
-https://stream.smotrim.ru/hls2/russia_24/playlist_3.m3u8
-#EXTINF:0,Россия 24+0 HD
-#EXTGRP:Информационные
-https://live.smotrim.ru/vgtrk/0/russia24-hd/1080p.m3u8
-#EXTINF:0,Соловьёв Лайв
-#EXTGRP:Информационные
-https://stream.smotrim.ru/hls/solovievlive/playlist.m3u8?entity=channel&id=292&sign=83652f1317ad220efe74a7606d9a7f37
 #EXTINF:0,СТС
 #EXTGRP:Развлекательные
 https://streaming.televizor-24-tochka.ru/live/296.m3u8
@@ -43,33 +37,15 @@ http://tvoetv.space:8080/tvoetv/index.m3u8
 #EXTINF:0,Твоё ТВ Юмор (HD)
 #EXTGRP:Развлекательные
 http://tvoetv.space:8080/tvoetv_humor/index.m3u8
-#EXTINF:0,Здоровое ТВ
-#EXTGRP:Познавательные
-https://stream8.cinerama.uz/1428/tracks-v1a1/mono.m3u8
 #EXTINF:0,Беларусь 24 (1080p)
 #EXTGRP:News
 https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8
 #EXTINF:0,Звезда Плюс
 #EXTGRP:Undefined
 http://tvchannelstream1.tvzvezda.ru/cdn/zvezdaplus/playlist.m3u8
-
-#EXTINF:0,LTV1 LV
-#EXTGRP:Балтика
-http://stream.mcquack.net/34/index.m3u8
-#EXTINF:0,LTV7 HD LV
-#EXTGRP:Балтика
-http://stream.mcquack.net/371/index.m3u8
-#EXTINF:0,Go3 Sport LV
-#EXTGRP:Балтика
-http://stream.mcquack.net/416/index.m3u8
-#EXTINF:0,TV3 life LV
-#EXTGRP:Балтика
-http://stream.mcquack.net/373/index.m3u8
-#EXTINF:0,Re:TV HD LV
-#EXTGRP:Балтика
-https://retv2132.cloudycdn.services/slive/_definst_/retv_retv_channel_5k7_42787_default_891_hls.smil/playlist.m3u8
-
-
+#EXTINF:0,Белгород 24
+#EXTGRP:unsorted
+http://belnovosti.cdn.easyhoster.ru:8080/stream.m3u8
 
 
 
@@ -85,9 +61,6 @@ http://sirius.greenhosting.ru/MultimaniaRu/video.m3u8
 #EXTINF:0,Россия 24 Тамбов [1024x576]
 #EXTGRP:unsorted
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/tambov/russia24-sd/index.m3u8
-#EXTINF:0,Белгород 24
-#EXTGRP:unsorted
-http://belnovosti.cdn.easyhoster.ru:8080/stream.m3u8
 #EXTINF:0,Первый канал HD
 #EXTGRP:unsorted
 https://edge4.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
