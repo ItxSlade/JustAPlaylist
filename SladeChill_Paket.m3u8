@@ -4,9 +4,6 @@
 https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=q40R6r-s6JxUfE3pWc_ejQ&e=2080556500&scheme=https
 #EXTINF:0,Россия 1 (Санкт-Петербург) (1080p)
 http://live-gtrk.smotrim.ru/vgtrk/maykop/russia1-hd/index.m3u8
-#EXTINF:0,Россия 24
-#EXTGRP:Информационные
-https://stream.smotrim.ru/hls2/givc11_hd/playlist_4.m3u8
 #EXTINF:0,Россия К
 #EXTGRP:Информационные
 https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
@@ -34,6 +31,8 @@ https://bl.rutube.ru/livestream/5ab908fccfac5bb43ef2b1e4182256b0/index.m3u8?s=FW
 #EXTINF:0,СТС
 #EXTGRP:Развлекательные
 https://streaming.televizor-24-tochka.ru/live/296.m3u8
+
+
 
 #EXTINF:0,Твоё ТВ (HD)
 #EXTGRP:Развлекательные
