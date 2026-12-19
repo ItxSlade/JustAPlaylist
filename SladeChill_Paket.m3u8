@@ -2,11 +2,15 @@
 #EXTINF:0,Первый канал HD
 #EXTGRP:Rutube VPN
 https://bl.rutube.ru/livestream/c58f502c7bb34a8fcdd976b221fca292/index.m3u8?s=q40R6r-s6JxUfE3pWc_ejQ&e=2080556500&scheme=https
-#EXTINF:0,Россия 1 (Санкт-Петербург) (1080p)
-http://live-gtrk.smotrim.ru/vgtrk/maykop/russia1-hd/index.m3u8
+#EXTINF:0,Россия 1 FHD
+#EXTGRP:Rutube VPN
+https://bl.rutube.ru/livestream/2742a3c42be661ea732705f80adb7bdd/index.m3u8?s=5CnsDFJ_RWsivKgkgoC3qQ&e=2097703317&scheme=https
+#EXTINF:0,Россия 24 FHD
+#EXTGRP:Rutube VPN
+https://bl.rutube.ru/livestream/ad6ba2e9e587406b29978b861b7b7dd1/index.m3u8?s=l_9CehUbgj2EjRpIyG7Kig&e=2097703374&scheme=https
 #EXTINF:0,Россия К
-#EXTGRP:Информационные
-https://live.smotrim.ru/vgtrk/0/kultura-hd/index.m3u8
+#EXTGRP:Rutube VPN
+https://bl.rutube.ru/livestream/d0c0d69362edfbe706cb82d973439bb5/index.m3u8?s=di_vW-iGqTL1bM12jW5wEw&e=2097703438&scheme=https
 #EXTINF:0,Белгород 24
 #EXTGRP:unsorted
 http://belnovosti.cdn.easyhoster.ru:8080/stream.m3u8
@@ -25,13 +29,24 @@ https://bl.rutube.ru/livestream/c37cd74192c6bc3d6cd6077c0c4fd686/index.m3u8?s=VE
 #EXTINF:0,ТНТ HD
 #EXTGRP:Rutube VPN
 https://bl.rutube.ru/livestream/546602986e6a424d74d594876ddb3f04/index.m3u8?s=79yTlQQFl75zut7nHeoDJA&e=2080556501&scheme=https
+#EXTINF:0,ТНТ4
+#EXTGRP:Rutube VPN
+https://bl.rutube.ru/livestream/c801a7087e29a097192d74c270fbc6c1/index.m3u8?s=lLRrR4sApR1s0TsqaXwaLA&e=2097703118&scheme=https
 #EXTINF:0,Звезда
 #EXTGRP:Rutube VPN
 https://bl.rutube.ru/livestream/5ab908fccfac5bb43ef2b1e4182256b0/index.m3u8?s=FWM3pFUZ7jDnHYAuWYVruQ&e=2080556519&scheme=https
-#EXTINF:0,СТС
-#EXTGRP:Развлекательные
-https://streaming.televizor-24-tochka.ru/live/296.m3u8
-
+#EXTINF:0,ТВ3
+#EXTGRP:Rutube VPN
+https://bl.rutube.ru/livestream/7bf12d9c050f9a7ef3728db5730432ae/index.m3u8?s=UQ6o0XCrR9cK7Rub11avqQ?e=2097702556?scheme=https
+#EXTINF:0,Пятница!
+#EXTGRP:Rutube VPN
+https://bl.rutube.ru/livestream/9f87a9a0cecbe773be6fddcbd93585ac/index.m3u8?s=KWp1LaOs9CEPMsII4k5wSQ&e=2097702818&scheme=https
+#EXTINF:0,Соловьёв Лайв
+#EXTGRP:Rutube VPN
+https://bl.rutube.ru/livestream/c9b87c0b00cfff9b37f95b9c8e4eed42/index.m3u8?s=lz_-SPjoxLRA00ISpscJxA&e=2097703524&scheme=https
+#EXTINF:0,2Х2
+#EXTGRP:Rutube VPN
+https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?s=LK4uIr2U_YomVsRQtnGykA&e=2097703597&scheme=https
 
 
 #EXTINF:0,Твоё ТВ (HD)
@@ -79,3 +94,6 @@ https://cdn.ntv.ru/ntv0/playlist.m3u8
 #EXTINF:0,Звезда (HD)
 #EXTGRP:Запасное
 http://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8
+#EXTINF:0,Россия 1 (1080p)
+#EXTGRP:Запасное
+https://stream.smotrim.ru/hls2/russia1_plus1/playlist_5.m3u8
