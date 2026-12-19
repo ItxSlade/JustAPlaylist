@@ -11,15 +11,6 @@ https://bl.rutube.ru/livestream/ad6ba2e9e587406b29978b861b7b7dd1/index.m3u8?s=l_
 #EXTINF:0,Россия К
 #EXTGRP:Rutube VPN
 https://bl.rutube.ru/livestream/d0c0d69362edfbe706cb82d973439bb5/index.m3u8?s=di_vW-iGqTL1bM12jW5wEw&e=2097703438&scheme=https
-#EXTINF:0,Белгород 24
-#EXTGRP:unsorted
-http://belnovosti.cdn.easyhoster.ru:8080/stream.m3u8
-#EXTINF:0,Беларусь 24 (1080p)
-#EXTGRP:News
-https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8
-#EXTINF:0,Планета РТР
-#EXTGRP:Информационные
-https://stream.smotrim.ru/hls/planeta_rtr_euro/playlist.m3u8?entity=channel&id=510&sign=5c0ac65d75140fac2fd938d77c92138d
 #EXTINF:0,Нейзвестная Россия
 #EXTGRP:Информационные
 https://cdn.ntv.ru/unknown_russia/playlist.m3u8
@@ -35,47 +26,100 @@ https://bl.rutube.ru/livestream/c801a7087e29a097192d74c270fbc6c1/index.m3u8?s=lL
 #EXTINF:0,Звезда
 #EXTGRP:Rutube VPN
 https://bl.rutube.ru/livestream/5ab908fccfac5bb43ef2b1e4182256b0/index.m3u8?s=FWM3pFUZ7jDnHYAuWYVruQ&e=2080556519&scheme=https
+#EXTINF:0,Звезда Плюс
+#EXTGRP:Undefined
+http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8
 #EXTINF:0,ТВ3
 #EXTGRP:Rutube VPN
-https://bl.rutube.ru/livestream/7bf12d9c050f9a7ef3728db5730432ae/index.m3u8?s=UQ6o0XCrR9cK7Rub11avqQ?e=2097702556?scheme=https
+https://bl.rutube.ru/livestream/7bf12d9c050f9a7ef3728db5730432ae/index.m3u8?s=UQ6o0XCrR9cK7Rub11avqQ&e=2097702556&scheme=https
 #EXTINF:0,Пятница!
 #EXTGRP:Rutube VPN
 https://bl.rutube.ru/livestream/9f87a9a0cecbe773be6fddcbd93585ac/index.m3u8?s=KWp1LaOs9CEPMsII4k5wSQ&e=2097702818&scheme=https
+#EXTINF:0,Че!
+#EXTGRP:Rutube VPN
+https://bl.rutube.ru/livestream/5bbff90167d1b1d88fda92376ec7a651/index.m3u8?s=qetKEKO8DkC4I2XyuFqk6Q&e=2097720517&scheme=https
 #EXTINF:0,Соловьёв Лайв
 #EXTGRP:Rutube VPN
 https://bl.rutube.ru/livestream/c9b87c0b00cfff9b37f95b9c8e4eed42/index.m3u8?s=lz_-SPjoxLRA00ISpscJxA&e=2097703524&scheme=https
+#EXTINF:0,12 Канал
+#EXTGRP:Rutube VPN
+https://bl.rutube.ru/livestream/7d6d8c8fc5c6e02d9c0b78eb451f3bd0/index.m3u8?s=-kCOyY61o_EG5uPWau9Nfw&e=2097719924&scheme=https
+#EXTINF:0,Первый крымский
+#EXTGRP:Rutube VPN
+https://bl.rutube.ru/livestream/3bbbfe178e58ca0830a701e0624f20d8/index.m3u8?s=O9-XjPK03mkx4z9ilAdMmw&e=2097720007&scheme=https
 #EXTINF:0,2Х2
 #EXTGRP:Rutube VPN
 https://bl.rutube.ru/livestream/392b4686b770bae2da6bf5ac4574add5/index.m3u8?s=LK4uIr2U_YomVsRQtnGykA&e=2097703597&scheme=https
-
-
+#EXTINF:0,Телеканал Юрган
+#EXTGRP:Rutube VPN
+https://bl.rutube.ru/livestream/601ca3d760de90391c18772e43d5190e/index.m3u8?s=eZi5iMSlcyyKhG0RTCNEzA&e=2097720437&scheme=https
+#EXTINF:0,ОТР
+#EXTGRP:Rutube VPN
+https://bl.rutube.ru/livestream/faa934385b83f9e8a92f5484defae5fa/index.m3u8?s=mc6tuv8mOpALUnCQg2tAqA&e=2097720605&scheme=https
+#EXTINF:0,360° (HD)
+#EXTGRP:Общественные
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/playlist.m3u8
+#EXTINF:0,Киножелезо
+#EXTGRP:Rutube VPN
+https://bl.rutube.ru/livestream/4965b7b928c4a143d708ab424be01d37/index.m3u8?s=rH_eVQpv3_mVTO_gvULztw&e=2097720664&scheme=https
 #EXTINF:0,Твоё ТВ (HD)
 #EXTGRP:Развлекательные
 http://tvoetv.space:8080/tvoetv/index.m3u8
 #EXTINF:0,Твоё ТВ Юмор (HD)
 #EXTGRP:Развлекательные
 http://tvoetv.space:8080/tvoetv_humor/index.m3u8
-#EXTINF:0,Звезда Плюс
-#EXTGRP:Undefined
-http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8
-#EXTINF:0,360° (HD)
-#EXTGRP:Общественные
-https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/playlist.m3u8
+#EXTINF:0,КРИМИНАЛЬНЫЕ ФИЛЬМЫ
+#EXTGRP:Rutube VPN
+https://bl.rutube.ru/livestream/87d8eb5aac1c9edae08717331f2adf3a/index.m3u8?s=1N2yQQ1sGi6nZiIpjq2d6w&e=2097720835&scheme=https
+#EXTINF:0,УЖАСЫ И ХОРРОРЫ
+#EXTGRP:Rutube VPN
+https://bl.rutube.ru/livestream/1e74326173960505fb60f107e132fe6f/index.m3u8?s=ls_dIqq_CjSeUJwufoNTpA&e=2097720920&scheme=https
+#EXTINF:0,ЭКШН ФИЛЬМЫ
+#EXTGRP:Rutube VPN
+https://bl.rutube.ru/livestream/1786622e52a6864eb3fd66b83733fef5/index.m3u8?s=x3DjEVLd6cm33oGPxS1lWw&e=2097720946&scheme=https
+#EXTINF:0,ФАНТАСТИЧЕСКИЕ ФИЛЬМЫ
+#EXTGRP:Rutube VPN
+https://bl.rutube.ru/livestream/54de765aeea96a73d23a24b4e2cab07d/index.m3u8?s=0VquUfo517pbEQw5WVBZTw&e=2097721064&scheme=https
+#EXTINF:0,ПРИКЛЮЧЕНЧЕСКИЕ ФИЛЬМЫ
+#EXTGRP:Rutube VPN
+https://bl.rutube.ru/livestream/202d41c36b5ed9245216f5288be3a235/index.m3u8?s=T1ZY0GH1r-t5wfPRU_C8tg&e=2097721155&scheme=https
+#EXTINF:0,КОМЕДИИ ФИЛЬМЫ
+#EXTGRP:Rutube VPN
+https://bl.rutube.ru/livestream/7758ac4d77fac95e187144ee2c8b368d/index.m3u8?s=VDRVEM3jPT0jXZaRWfxiWQ&e=2097721447&scheme=https
+#EXTINF:0,СТС
+#EXTGRP:Развлекательные
+https://streaming.televizor-24-tochka.ru/live/296.m3u8
 
 
 
+#EXTINF:0,Мультимейшн
+#EXTGRP:Детские
+https://bl.rutube.ru/livestream/bc2933d28daf33f5a68257ebc72787cd/index.m3u8?s=nsAeJZ4pMQoYt2_sVun4wg&e=2097719867&scheme=https
+#EXTINF:0,Мульташечки
+#EXTGRP:Детские
+https://bl.rutube.ru/livestream/25a96d214a176541fba1d342ac760ee9/index.m3u8?s=-_d4th7yEfmrtKRcPuGcMQ&e=2097719816&scheme=https
+#EXTINF:0,Cartoon Network
+#EXTGRP:Детские
+https://bl.rutube.ru/livestream/d2119cfb95146b3983cf05c1fe35e66f/index.m3u8?s=07ejcrpcy5Qjss0WRujcIA&e=2097719776&scheme=https
+#EXTINF:0,Nickelodeon
+#EXTGRP:Детские
+https://bl.rutube.ru/livestream/e902c1a059034a1537430b2aa5aedece/index.m3u8?s=_7Xew9Mq_2HBCefgrOHkfw&e=2097719713&scheme=https
 #EXTINF:0,Карусель
 #EXTGRP:Детские
 https://stream.russian-tv.com/stream?channel=karusel
 #EXTINF:0,Солнце
 #EXTGRP:Детские
-http://tv.mediacdn.ru/live/solntse/playlist.m3u8
+https://bl.rutube.ru/livestream/2dba20a8405e57935827cb5721c2b759/index.m3u8?s=JM_f_dxAUgPBcBIddh9cLQ&e=2097723015&scheme=https
 
 
+#EXTINF:0,Белгород 24
+#EXTGRP:unsorted
+http://belnovosti.cdn.easyhoster.ru:8080/stream.m3u8
+#EXTINF:0,Беларусь 24 (1080p)
+#EXTGRP:News
+https://ngtrk.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8
 
-#EXTINF:0, LTV1
-#EXTGRP:Latvija
-https://lsm.eu.cdns-redge.media/livehls/o2/lsm-live/live/ltv1_pasaule/live.livx/playlist.m3u8
+
 #EXTINF:0, RADIO SWH TV
 #EXTGRP:Latvija
 https://00ff00.latnet.media/edge/swh_tv.smil/playlist.m3u8
@@ -85,15 +129,3 @@ https://retv2132.cloudycdn.services/slive/_definst_/retv_retv_channel_5k7_42787_
 #EXTINF:0, Jurmala TV
 #EXTGRP:Latvija
 http://air.star.lv/TV_Jurmala_multistream/tracks-v3a1/mono.m3u8
-
-
-
-#EXTINF:0,НТВ HD
-#EXTGRP:Запасное
-https://cdn.ntv.ru/ntv0/playlist.m3u8
-#EXTINF:0,Звезда (HD)
-#EXTGRP:Запасное
-http://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist_hdhigh.m3u8
-#EXTINF:0,Россия 1 (1080p)
-#EXTGRP:Запасное
-https://stream.smotrim.ru/hls2/russia1_plus1/playlist_5.m3u8
